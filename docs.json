@@ -1,0 +1,11 @@
+{
+ "$schema": "https://docs.page/schema.json",
+ "name": "Guías de datos de vivienda: Portugal (400 estudios de Aptología)",
+ "description": "400 estudios abiertos de vivienda en Portugal (Aptología, CC BY 4.0)",
+ "social": {
+  "github": "elbroker/aptologia-guias-portugal-f9449"
+ },
+ "seo": {
+  "noindex": false
+ }
+}
